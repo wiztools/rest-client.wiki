@@ -65,8 +65,8 @@
 **2008-01-30**
 
  * Version 2.0 Released. New features:
-   # Can persist Request and Response.
-   # Supports JUnit test (using Groovy).
+   1. Can persist Request and Response.
+   2. Supports JUnit test (using Groovy).
 
 **2007-12-10**
 
