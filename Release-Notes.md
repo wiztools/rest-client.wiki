@@ -1,10 +1,10 @@
-## v 3.3
+## v 3.3 (Upcoming)
 
 * Signed Mac build is available for purchase.
 * OpenJDK JVM is bundled with Mac builds.
 * Minimum version of Java required is increased to Java 7.
-* #3 Support for setting cookie version.
-* #1 and #2 Support for building in case-sensitive file system.
+* [#3](https://github.com/wiztools/rest-client/issues/3) Support for setting cookie version.
+* [#1](https://github.com/wiztools/rest-client/issues/1) and [#2](https://github.com/wiztools/rest-client/issues/2) Support for building in case-sensitive file system.
 * [GC Issue 198](https://code.google.com/p/rest-client/issues/detail?id=198)  NPE when body is not present.
 * [GC Issue 200](https://code.google.com/p/rest-client/issues/detail?id=200)  Optimized HTML syntax color support added.
 * [GC Issue 193](https://code.google.com/p/rest-client/issues/detail?id=193)  Windows test failure.
