@@ -1,3 +1,9 @@
+**2013-12-07**
+* Version 3.2.2 released.
+
+**2013-08-31**
+* Version 3.2.1 released.
+
 **2013-06-10**
 * Version 3.2 released.
 
