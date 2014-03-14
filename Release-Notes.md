@@ -1,5 +1,9 @@
+## v 3.3
+
 * [GC Issue 198](https://code.google.com/p/rest-client/issues/detail?id=198)  NPE when body is not present.
 * [GC Issue 200](https://code.google.com/p/rest-client/issues/detail?id=200)  Optimized HTML syntax color support added.
 * [GC Issue 193](https://code.google.com/p/rest-client/issues/detail?id=193)  Windows test failure.
 * [GC Issue 203](https://code.google.com/p/rest-client/issues/detail?id=203)  NFE in cli when RESTClient cli is run fresh (~/.rest-client/ does not exist).
 * [GC Issue 206](https://code.google.com/p/rest-client/issues/detail?id=206)  SslReqBean? trustStore and keyStore type changed to java.io.File.
+
+[Old Release Notes](https://code.google.com/p/rest-client/wiki/ReleaseNotes)
