@@ -1,5 +1,6 @@
 ## v 3.3
 
+* #3 Support for setting cookie version.
 * #1 and #2 Support for building in case-sensitive file system.
 * [GC Issue 198](https://code.google.com/p/rest-client/issues/detail?id=198)  NPE when body is not present.
 * [GC Issue 200](https://code.google.com/p/rest-client/issues/detail?id=200)  Optimized HTML syntax color support added.
