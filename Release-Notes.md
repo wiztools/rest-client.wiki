@@ -1,4 +1,9 @@
-## v 3.3 (Upcoming)
+## v 3.3.1 (Upcoming)
+
+* [#4](https://github.com/wiztools/rest-client/issues/4) File name attribute to Content-Disposition header.
+* HTTPClient version updated to 4.3.3.
+
+## v 3.3
 
 * Signed Mac build is available for purchase.
 * OpenJDK JVM is bundled with Mac builds.
