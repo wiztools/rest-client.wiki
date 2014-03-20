@@ -16,4 +16,4 @@ Substitute NN with the version number.
 
 For open-source build, GateKeeper needs to be disabled: *System Preferences > Security & Privacy > General > Allow apps downloaded from: Anywhere*. More details from [Apple](http://support.apple.com/kb/ht5290).
 
-If you have purchased signed binary, you don't have to change GateKeeper settings.
+If you have [purchased signed binary](http://sites.fastspring.com/wiztools/product/restclient), you don't have to change GateKeeper settings.
