@@ -5,6 +5,7 @@
 * HTTPClient version updated to 4.3.3.
 * [#9](https://github.com/wiztools/rest-client/pull/9) Configurable scroll speed.
 * [#9](https://github.com/wiztools/rest-client/pull/9) Remembering the last directory used.
+* [#6](https://github.com/wiztools/rest-client/issues/6) Request retries should not happen in a tool like RESTClient.
 
 ## v 3.3
 
