@@ -1,5 +1,6 @@
 ## v 3.3.1 (Upcoming)
 
+* [#7](https://github.com/wiztools/rest-client/issues/7) NPE when POSTing.
 * [#4](https://github.com/wiztools/rest-client/issues/4) File name attribute to Content-Disposition header.
 * HTTPClient version updated to 4.3.3.
 * [#9](https://github.com/wiztools/rest-client/pull/9) Configurable scroll speed.
