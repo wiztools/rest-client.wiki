@@ -1,3 +1,6 @@
+**2014-04-15**
+* Version 3.3.1 released.
+
 **2014-03-14**
 * Version 3.3 released.
 
