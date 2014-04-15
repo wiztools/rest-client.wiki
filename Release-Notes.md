@@ -1,4 +1,8 @@
-## v 3.3.1 (Upcoming)
+## v 3.3.2 (Upcoming)
+
+TBD
+
+## v 3.3.1
 
 * [#7](https://github.com/wiztools/rest-client/issues/7) NPE when POSTing.
 * [#4](https://github.com/wiztools/rest-client/issues/4) File name attribute to Content-Disposition header.
