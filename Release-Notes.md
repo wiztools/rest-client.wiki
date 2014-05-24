@@ -1,4 +1,8 @@
-## v 3.4 (Upcoming)
+## v 3.4.1 (Upcoming)
+
+TBD
+
+## v 3.4
 
 * Added DnD support for all major components.
 * [#11](https://github.com/wiztools/rest-client/issues/11) PKCS12 format certificate support added.
