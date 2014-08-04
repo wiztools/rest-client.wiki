@@ -1,6 +1,9 @@
 ## v 3.4.1 (Upcoming)
 
-TBD
+* [#17](https://github.com/wiztools/rest-client/issues/17) Mac UI tabs were not rendering correct.
+* [#10](https://github.com/wiztools/rest-client/issues/10) UI scaling for higher resolution display units.
+* [#19](https://github.com/wiztools/rest-client/issues/19) XML, JSON and HTML formatting support in request body.
+* Updated dependencies to latest versions.
 
 ## v 3.4
 
