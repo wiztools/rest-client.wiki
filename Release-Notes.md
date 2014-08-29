@@ -1,4 +1,4 @@
-## v 3.4.1 (Upcoming)
+## v 3.4.1
 
 * [#17](https://github.com/wiztools/rest-client/issues/17) Mac UI tabs were not rendering correct.
 * [#10](https://github.com/wiztools/rest-client/issues/10) UI scaling for higher resolution display units.
