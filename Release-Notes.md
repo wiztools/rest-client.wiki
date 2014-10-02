@@ -1,3 +1,10 @@
+## v 3.4.2
+
+* [#21](https://github.com/wiztools/rest-client/issues/21) Multipart message encoding types added.
+* [#15](https://github.com/wiztools/rest-client/issues/15) In-app notification of newer version availability.
+* Minor bug fixes.
+* Dependencies updated.
+
 ## v 3.4.1
 
 * [#17](https://github.com/wiztools/rest-client/issues/17) Mac UI tabs were not rendering correct.
