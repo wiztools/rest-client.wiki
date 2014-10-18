@@ -1,4 +1,4 @@
-## v 3.4.2 (Upcoming)
+## v 3.4.2
 
 * [#21](https://github.com/wiztools/rest-client/issues/21) Multipart message encoding types added.
 * [#15](https://github.com/wiztools/rest-client/issues/15) In-app notification of newer version availability.
