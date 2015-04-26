@@ -1,4 +1,4 @@
-## v 3.5
+## v 3.5 (Upcoming)
 
 * [#28](https://github.com/wiztools/rest-client/issues/28) autocomplete of common HTTP header.
 * [#27](https://github.com/wiztools/rest-client/issues/27) clear history now clears URL box history too.
