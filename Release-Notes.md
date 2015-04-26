@@ -1,3 +1,10 @@
+## v 3.5
+
+* [#28](https://github.com/wiztools/rest-client/issues/28) autocomplete of common HTTP header.
+* [#27](https://github.com/wiztools/rest-client/issues/27) clear history now clears URL box history too.
+* [#5](https://github.com/wiztools/rest-client/issues/5) added support for multiple multipart subtypes.
+* httpclient dependency upgraded.
+
 ## v 3.4.2
 
 * [#21](https://github.com/wiztools/rest-client/issues/21) Multipart message encoding types added.
