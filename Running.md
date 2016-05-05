@@ -1,6 +1,6 @@
 ### Requirements
 
-Requires Java 7 or above.
+Requires Java 8 or above.
 
 ### Running
 
