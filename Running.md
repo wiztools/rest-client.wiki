@@ -12,6 +12,6 @@ In Linux or UNIX based systems, execute thus:
 
 Substitute NN with the version number.
 
-#### Running in Mountain Lion / Mavericks
+#### Running in Mountain Lion / Mavericks / El Captain
 
 For open-source build, GateKeeper needs to be disabled: *System Preferences > Security & Privacy > General > Allow apps downloaded from: Anywhere*. More details from [Apple](http://support.apple.com/kb/ht5290).
