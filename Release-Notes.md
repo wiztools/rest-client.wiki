@@ -1,4 +1,8 @@
-## v 3.5 (Upcoming)
+## v 3.6 (Upcoming)
+
+* [#48](https://github.com/wiztools/rest-client/issues/48) [#50](https://github.com/wiztools/rest-client/issues/50) option to ignore all SSL certificate warnings.
+
+## v 3.5
 
 * [#28](https://github.com/wiztools/rest-client/issues/28) autocomplete of common HTTP header.
 * [#27](https://github.com/wiztools/rest-client/issues/27) clear history now clears URL box history too.
