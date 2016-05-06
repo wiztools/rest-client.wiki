@@ -2,6 +2,7 @@
 
 * [#48](https://github.com/wiztools/rest-client/issues/48) [#50](https://github.com/wiztools/rest-client/issues/50) option to ignore all SSL certificate warnings.
 * [#49](https://github.com/wiztools/rest-client/pull/49) GET now supports body.
+* Build moved to Gradle.
 
 ## v 3.5
 
