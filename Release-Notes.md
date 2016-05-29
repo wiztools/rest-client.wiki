@@ -1,4 +1,6 @@
-## v 3.6 (Upcoming)
+## v?? (Upcoming)
+
+## v 3.6
 
 * [#46](https://github.com/wiztools/rest-client/issues/46) [#47](https://github.com/wiztools/rest-client/issues/47) Added support for custom HTTP methods.
 * [#48](https://github.com/wiztools/rest-client/issues/48) [#50](https://github.com/wiztools/rest-client/issues/50) option to ignore all SSL certificate warnings.
