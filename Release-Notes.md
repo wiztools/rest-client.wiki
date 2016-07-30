@@ -1,4 +1,7 @@
-## v?? (Upcoming)
+## v 3.6.1
+* Bug fixes in custom HTTP methods.
+* Support for PEM files in SSL truststore / keystore configuration.
+* JS and CSS file content rendered with correct syntax highlighting.
 
 ## v 3.6
 
