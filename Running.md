@@ -8,7 +8,7 @@ In Windows, just click (or double-click--as per your configuration) the Jar file
 
 In Linux or UNIX based systems, execute thus:
 
-    $ java -jar restclient-ui-NN-jar-with-dependencies.jar
+    $ java -jar restclient-ui-NN-fat.jar
 
 Substitute NN with the version number.
 
