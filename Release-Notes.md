@@ -1,4 +1,10 @@
+## v 3.6.2
+
+* XML formatting now uses [jxmlfmt](https://github.com/wiztools/jxmlfmt).
+* Built using Java 10. Requires Java 10 to run.
+
 ## v 3.6.1
+
 * Bug fixes in custom HTTP methods.
 * Support for PEM files in SSL truststore / keystore configuration.
 * JS and CSS file content rendered with correct syntax highlighting.
