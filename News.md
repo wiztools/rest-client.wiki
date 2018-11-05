@@ -1,3 +1,5 @@
+See [releases](https://github.com/wiztools/rest-client/releases) page for latest releases.
+
 **2014-04-15**
 * Version 3.3.1 released.
 
