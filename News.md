@@ -1,5 +1,8 @@
 See [releases](https://github.com/wiztools/rest-client/releases) page for latest releases.
 
+**2025-01-15**
+* Version [4.0](https://github.com/wiztools/rest-client/releases/tag/v4.0.0) released.
+
 **2014-04-15**
 * Version 3.3.1 released.
 
