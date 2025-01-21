@@ -1,4 +1,4 @@
-## Browser Compatible
+## Legacy
 
 ```
 POST / HTTP/1.1
@@ -22,7 +22,7 @@ Hello World
 
 ```
 
-## RFC 6532
+## Extended
 
 ```
 POST / HTTP/1.1
